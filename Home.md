@@ -26,6 +26,6 @@
 ## Week 6 
 * The same work was continued.
 
-##Week 7
+## Week 7
 * Did the Mid-Progress Report.
 * Implementing the Translator.
