@@ -2,7 +2,7 @@
 ## LANGUAGE TRANSLATOR FROM AN LIVE IMAGE
 ### Contributors
 + Anuj Revankar  15CO109
-+ Tarun Karthik  15CO155
++ A Tarun Karthik  15CO155
 + Rathan Kumar G 15CO139
 
 ## Week 1
