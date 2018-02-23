@@ -28,4 +28,8 @@
 
 ## Week 7
 * Did the Mid-Progress Report.
-* Implementing the Translator.
+* added "choose image from gallary option"
+
+## Week 8
+* Corrected Errors
+* Implementing Translator api
