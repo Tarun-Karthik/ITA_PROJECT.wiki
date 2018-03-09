@@ -28,8 +28,18 @@
 
 ## Week 7
 * Did the Mid-Progress Report.
-* added "choose image from gallary option"
+* Implemented scanning from an image
 
 ## Week 8
-* Corrected Errors
-* Implementing Translator api
+* Combined the both the scanning from live image and from a static image
+* debugging
+
+## Week 9
+* Decided to use Yandex API for translation
+* Created a unique key which is required for the above API
+
+## Week 10
+* Implemented Yandex in the Live image part
+
+## Week 11
+* Debugging 
