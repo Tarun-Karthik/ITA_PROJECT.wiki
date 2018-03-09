@@ -43,3 +43,5 @@
 
 ## Week 11
 * Debugging the Android Code(AsyncTasks)
+* Successfully translated a word
+* trying to debug errors in displaying the translated text
