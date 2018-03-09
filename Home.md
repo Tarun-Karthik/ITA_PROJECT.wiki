@@ -42,4 +42,4 @@
 * Implemented Yandex in the Live image part
 
 ## Week 11
-* Debugging 
+* Debugging the Android Code(AsyncTasks)
