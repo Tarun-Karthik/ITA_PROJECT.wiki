@@ -45,3 +45,10 @@
 * Debugging the Android Code(AsyncTasks)
 * Successfully translated a word
 * trying to debug errors in displaying the translated text
+
+
+## Week 12
+* Completed coding for translation for the still images
+* Project works for still images
+* Debugging errors in live images for translation
+* Examining box approach for the organized text 
