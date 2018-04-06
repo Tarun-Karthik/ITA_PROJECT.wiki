@@ -52,3 +52,8 @@
 * Project works for still images
 * Debugging errors in live images for translation
 * Examining box approach for the organized text 
+
+## Week 13
+* Debugging the box approach
+* Trying to fix errors
+* Referred Google API for help
