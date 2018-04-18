@@ -57,3 +57,4 @@
 * Debugging the box approach
 * Trying to fix errors
 * Referred Google API for help
+* Added Login Page using Google Firebase
