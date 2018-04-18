@@ -40,20 +40,17 @@
 
 ## Week 10
 * Implemented Yandex in the Live image part
-
-## Week 11
 * Debugging the Android Code(AsyncTasks)
 * Successfully translated a word
 * trying to debug errors in displaying the translated text
 
-
-## Week 12
+## Week 11
 * Completed coding for translation for the still images
 * Project works for still images
 * Debugging errors in live images for translation
 * Examining box approach for the organized text 
 
-## Week 13
+## Week 12
 * Debugging the box approach
 * Trying to fix errors
 * Referred Google API for help
